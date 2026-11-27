@@ -1,3 +1,6 @@
+> **Branch `rn-0.81`: Old vs New Architecture comparison.** 0.81 is the last React Native version where the Old Architecture can be switched on.
+> From 0.82 on only the New Architecture exists, so the later versions are in other branches: `rn-0.89` (0.89.0-rc.3, default) and `rn-0.88` (0.88.1, latest stable). They show the same blocking on iOS.
+
 # Repro: iOS New Architecture puts every legacy module without a `methodQueue` on one shared serial queue
 
 Reproducer for a behavior change in React Native 0.75+ (PR #44916, "ship shared module queue").
